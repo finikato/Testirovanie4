@@ -1,0 +1,12 @@
+calc_after.cpp: In function ‘void bad_array()’:
+calc_after.cpp:41:9: warning: variable ‘arr’ set but not used [-Wunused-but-set-variable]
+   41 |     int arr[10];
+      |         ^~~
+calc_after.cpp: In function ‘void leak()’:
+calc_after.cpp:46:11: warning: unused variable ‘p’ [-Wunused-variable]
+   46 |     char* p = new char[10]; //2. утечка (нет delete[])
+      |           ^
+calc_after.cpp: In function ‘bool bad_cond(int, int)’:
+calc_after.cpp:50:11: warning: suggest parentheses around assignment used as truth value [-Wparentheses]
+   50 |     if (a = b) return true; //3. присваивание в условии
+      |         ~~^~~

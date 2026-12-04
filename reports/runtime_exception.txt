@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import log_parser_after as m; m.runtime_exception()
+                                  ~~~~~~~~~~~~~~~~~~~^^
+  File "/mnt/c/Users/User/Desktop/TESTpractic4/src/log_parser_after.py", line 99, in runtime_exception
+    return 1 / 0
+           ~~^~~
+ZeroDivisionError: division by zero

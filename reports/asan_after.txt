@@ -1,0 +1,53 @@
+--- mode=array ---
+--- mode=leak ---
+
+=================================================================
+==1169==ERROR: LeakSanitizer: detected memory leaks
+
+Direct leak of 10 byte(s) in 1 object(s) allocated from:
+    #0 0x744f5492c8cf in operator new[](unsigned long) ../../../../src/libsanitizer/asan/asan_new_delete.cpp:111
+    #1 0x58ddd9f1f6b3 in leak() /mnt/c/Users/User/Desktop/TESTpractic4/src/calc_after.cpp:46
+    #2 0x58ddd9f1f90d in main /mnt/c/Users/User/Desktop/TESTpractic4/src/calc_after.cpp:68
+    #3 0x744f5402a600  (/usr/lib/x86_64-linux-gnu/libc.so.6+0x2a600) (BuildId: 066527e430a32768d82741e00b81eebb1a872294)
+    #4 0x744f5402a717 in __libc_start_main (/usr/lib/x86_64-linux-gnu/libc.so.6+0x2a717) (BuildId: 066527e430a32768d82741e00b81eebb1a872294)
+    #5 0x58ddd9f1f4a4 in _start (/mnt/c/Users/User/Desktop/TESTpractic4/src/calc_after_asan+0x34a4) (BuildId: a1d1c7fc32500d3afa008e4406533430a9486d3d)
+
+SUMMARY: AddressSanitizer: 10 byte(s) leaked in 1 allocation(s).
+--- mode=null ---
+AddressSanitizer:DEADLYSIGNAL
+=================================================================
+==1172==ERROR: AddressSanitizer: SEGV on unknown address 0x000000000000 (pc 0x58ade573b737 bp 0x7fff794f2ea0 sp 0x7fff794f2e90 T0)
+==1172==The signal is caused by a WRITE memory access.
+==1172==Hint: address points to the zero page.
+    #0 0x58ade573b737 in null_deref() /mnt/c/Users/User/Desktop/TESTpractic4/src/calc_after.cpp:56
+    #1 0x58ade573b96b in main /mnt/c/Users/User/Desktop/TESTpractic4/src/calc_after.cpp:70
+    #2 0x75255022a600  (/usr/lib/x86_64-linux-gnu/libc.so.6+0x2a600) (BuildId: 066527e430a32768d82741e00b81eebb1a872294)
+    #3 0x75255022a717 in __libc_start_main (/usr/lib/x86_64-linux-gnu/libc.so.6+0x2a717) (BuildId: 066527e430a32768d82741e00b81eebb1a872294)
+    #4 0x58ade573b4a4 in _start (/mnt/c/Users/User/Desktop/TESTpractic4/src/calc_after_asan+0x34a4) (BuildId: a1d1c7fc32500d3afa008e4406533430a9486d3d)
+
+==1172==Register values:
+rax = 0x0000000000000000  rbx = 0x000071254e5d0120  rcx = 0x0000000000000003  rdx = 0x0000000000000000  
+rdi = 0x0000752550aed835  rsi = 0x000071254e5d0000  rbp = 0x00007fff794f2ea0  rsp = 0x00007fff794f2e90  
+ r8 = 0x0000000000000000   r9 = 0x00000000fffffff3  r10 = 0x0000000000000003  r11 = 0x00007525503972a0  
+r12 = 0x00000e24a9cba000  r13 = 0x000071254e5d0000  r14 = 0x0000752551328000  r15 = 0x00007fff794f2ed0  
+AddressSanitizer can not provide additional info.
+SUMMARY: AddressSanitizer: SEGV /mnt/c/Users/User/Desktop/TESTpractic4/src/calc_after.cpp:56 in null_deref()
+==1172==ABORTING
+--- mode=div ---
+AddressSanitizer:DEADLYSIGNAL
+=================================================================
+==1173==ERROR: AddressSanitizer: FPE on unknown address 0x58b03d94a755 (pc 0x58b03d94a755 bp 0x7ffdddd86620 sp 0x7ffdddd86620 T0)
+    #0 0x58b03d94a755 in div_zero_int() /mnt/c/Users/User/Desktop/TESTpractic4/src/calc_after.cpp:61
+    #1 0x58b03d94a995 in main /mnt/c/Users/User/Desktop/TESTpractic4/src/calc_after.cpp:71
+    #2 0x7abcd0e2a600  (/usr/lib/x86_64-linux-gnu/libc.so.6+0x2a600) (BuildId: 066527e430a32768d82741e00b81eebb1a872294)
+    #3 0x7abcd0e2a717 in __libc_start_main (/usr/lib/x86_64-linux-gnu/libc.so.6+0x2a717) (BuildId: 066527e430a32768d82741e00b81eebb1a872294)
+    #4 0x58b03d94a4a4 in _start (/mnt/c/Users/User/Desktop/TESTpractic4/src/calc_after_asan+0x34a4) (BuildId: a1d1c7fc32500d3afa008e4406533430a9486d3d)
+
+==1173==Register values:
+rax = 0x000000000000000a  rbx = 0x000076bccf1d0120  rcx = 0x0000000000000003  rdx = 0x0000000000000000  
+rdi = 0x00007abcd16ed835  rsi = 0x000076bccf1d00d0  rbp = 0x00007ffdddd86620  rsp = 0x00007ffdddd86620  
+ r8 = 0x0000000000000000   r9 = 0x00000000fffffff3  r10 = 0x0000000000000002  r11 = 0x00007abcd0f972a0  
+r12 = 0x00000ed799e3a000  r13 = 0x000076bccf1d0000  r14 = 0x00007abcd1f18000  r15 = 0x00007ffdddd86650  
+AddressSanitizer can not provide additional info.
+SUMMARY: AddressSanitizer: FPE /mnt/c/Users/User/Desktop/TESTpractic4/src/calc_after.cpp:61 in div_zero_int()
+==1173==ABORTING

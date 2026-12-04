@@ -1,0 +1,14 @@
+calc.cpp:1:2: information: Include file: <iostream> not found. Please note: Standard library headers do not need to be provided to get proper results. [missingIncludeSystem]
+#include <iostream>
+ ^
+calc.cpp:2:2: information: Include file: <vector> not found. Please note: Standard library headers do not need to be provided to get proper results. [missingIncludeSystem]
+#include <vector>
+ ^
+calc.cpp:3:2: information: Include file: <string> not found. Please note: Standard library headers do not need to be provided to get proper results. [missingIncludeSystem]
+#include <string>
+ ^
+calc.cpp:12:12: style: The member function 'Calculator::compute' can be static. [functionStatic]
+    double compute(double a, double b, char op) {
+           ^
+nofile:0:0: information: Active checkers: 186/189 (use --checkers-report=<filename> to see details) [checkersReport]
+

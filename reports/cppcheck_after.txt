@@ -1,0 +1,53 @@
+calc_after.cpp:1:2: information: Include file: <iostream> not found. Please note: Standard library headers do not need to be provided to get proper results. [missingIncludeSystem]
+#include <iostream>
+ ^
+calc_after.cpp:2:2: information: Include file: <vector> not found. Please note: Standard library headers do not need to be provided to get proper results. [missingIncludeSystem]
+#include <vector>
+ ^
+calc_after.cpp:3:2: information: Include file: <string> not found. Please note: Standard library headers do not need to be provided to get proper results. [missingIncludeSystem]
+#include <string>
+ ^
+calc_after.cpp:42:8: error: Array 'arr[10]' accessed at index 100, which is out of bounds. [arrayIndexOutOfBounds]
+    arr[100] = 1; //1. ?‘<‘:?? úø ?‘?ø?ñ‘Å‘<
+       ^
+calc_after.cpp:12:12: style: The member function 'Calculator::compute' can be static. [functionStatic]
+    double compute(double a, double b, char op) {
+           ^
+calc_after.cpp:47:1: error: Memory leak: p [memleak]
+}
+^
+calc_after.cpp:56:6: error: Null pointer dereference: p [nullPointer]
+    *p = 5; //4. ‘?øú‘<?ç???ø?ñç nullptr
+     ^
+calc_after.cpp:55:14: note: Assignment 'p=nullptr', assigned value is 0
+    int* p = nullptr;
+             ^
+calc_after.cpp:56:6: note: Null pointer dereference
+    *p = 5; //4. ‘?øú‘<?ç???ø?ñç nullptr
+     ^
+calc_after.cpp:61:15: error: Division by zero. [zerodiv]
+    return 10 / x; //5. ‘Åç>?‘Øñ‘?>ç???ç ?ç>ç?ñç ?ø ??>‘?
+              ^
+calc_after.cpp:60:13: note: Assignment 'x=0', assigned value is 0
+    int x = 0;
+            ^
+calc_after.cpp:61:15: note: Division by zero
+    return 10 / x; //5. ‘Åç>?‘Øñ‘?>ç???ç ?ç>ç?ñç ?ø ??>‘?
+              ^
+calc_after.cpp:46:11: style: Variable 'p' can be declared as pointer to const [constVariablePointer]
+    char* p = new char[10]; //2. ‘?‘'ç‘Øóø (?ç‘' delete[])
+          ^
+calc_after.cpp:42:14: style: Variable 'arr[100]' is assigned a value that is never used. [unreadVariable]
+    arr[100] = 1; //1. ?‘<‘:?? úø ?‘?ø?ñ‘Å‘<
+             ^
+calc_after.cpp:46:13: style: Variable 'p' is assigned a value that is never used. [unreadVariable]
+    char* p = new char[10]; //2. ‘?‘'ç‘Øóø (?ç‘' delete[])
+            ^
+calc_after.cpp:46:11: style: Variable 'p' is allocated memory that is never used. [unusedAllocatedMemory]
+    char* p = new char[10]; //2. ‘?‘'ç‘Øóø (?ç‘' delete[])
+          ^
+calc_after.cpp:50:11: style: Variable 'a' is assigned a value that is never used. [unreadVariable]
+    if (a = b) return true; //3. õ‘?ñ‘??øñ?ø?ñç ? ‘?‘?>??ññ
+          ^
+nofile:0:0: information: Active checkers: 186/189 (use --checkers-report=<filename> to see details) [checkersReport]
+

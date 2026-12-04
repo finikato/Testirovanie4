@@ -1,0 +1,87 @@
+13941 warnings generated.
+/mnt/c/Users/User/Desktop/TESTpractic4/src/calc_after.cpp:12:30: warning: 2 adjacent parameters of 'compute' of convertible types are easily swapped by mistake [bugprone-easily-swappable-parameters]
+   12 |     double compute(double a, double b, char op) {
+      |                              ^~~~~~~~~~~~~~~~~
+/mnt/c/Users/User/Desktop/TESTpractic4/src/calc_after.cpp:12:37: note: the first parameter in the range is 'b'
+   12 |     double compute(double a, double b, char op) {
+      |                                     ^
+/mnt/c/Users/User/Desktop/TESTpractic4/src/calc_after.cpp:12:45: note: the last parameter in the range is 'op'
+   12 |     double compute(double a, double b, char op) {
+      |                                             ^~
+/mnt/c/Users/User/Desktop/TESTpractic4/src/calc_after.cpp:12:40: note: 'double' and 'char' may be implicitly converted
+   12 |     double compute(double a, double b, char op) {
+      |                                        ^
+/mnt/c/Users/User/Desktop/TESTpractic4/src/calc_after.cpp:42:5: warning: Out of bound access to memory after the end of 'arr' [clang-analyzer-security.ArrayBound]
+   42 |     arr[100] = 1; //1. выход за границы
+      |     ^
+/mnt/c/Users/User/Desktop/TESTpractic4/src/calc_after.cpp:65:24: note: Assuming 'argc' is <= 1
+   65 |     std::string mode = argc > 1 ? argv[1] : "";
+      |                        ^~~~~~~~
+/mnt/c/Users/User/Desktop/TESTpractic4/src/calc_after.cpp:65:24: note: '?' condition is false
+/mnt/c/Users/User/Desktop/TESTpractic4/src/calc_after.cpp:67:5: note: Taking true branch
+   67 |     if (mode == "array") { bad_array(); return 0; }
+      |     ^
+/mnt/c/Users/User/Desktop/TESTpractic4/src/calc_after.cpp:67:28: note: Calling 'bad_array'
+   67 |     if (mode == "array") { bad_array(); return 0; }
+      |                            ^~~~~~~~~~~
+/mnt/c/Users/User/Desktop/TESTpractic4/src/calc_after.cpp:42:5: note: Access of 'arr' at index 100, while it holds only 10 'int' elements
+   42 |     arr[100] = 1; //1. выход за границы
+      |     ^~~~~~~~
+/mnt/c/Users/User/Desktop/TESTpractic4/src/calc_after.cpp:42:5: warning: array index 100 is past the end of the array (that has type 'int[10]') [clang-diagnostic-array-bounds]
+   42 |     arr[100] = 1; //1. выход за границы
+      |     ^   ~~~
+/mnt/c/Users/User/Desktop/TESTpractic4/src/calc_after.cpp:41:5: note: array 'arr' declared here
+   41 |     int arr[10];
+      |     ^
+/mnt/c/Users/User/Desktop/TESTpractic4/src/calc_after.cpp:46:11: warning: Value stored to 'p' during its initialization is never read [clang-analyzer-deadcode.DeadStores]
+   46 |     char* p = new char[10]; //2. утечка (нет delete[])
+      |           ^   ~~~~~~~~~~~~
+/mnt/c/Users/User/Desktop/TESTpractic4/src/calc_after.cpp:46:11: note: Value stored to 'p' during its initialization is never read
+   46 |     char* p = new char[10]; //2. утечка (нет delete[])
+      |           ^   ~~~~~~~~~~~~
+/mnt/c/Users/User/Desktop/TESTpractic4/src/calc_after.cpp:47:1: warning: Potential leak of memory pointed to by 'p' [clang-analyzer-cplusplus.NewDeleteLeaks]
+   47 | }
+      | ^
+/mnt/c/Users/User/Desktop/TESTpractic4/src/calc_after.cpp:65:24: note: Assuming 'argc' is <= 1
+   65 |     std::string mode = argc > 1 ? argv[1] : "";
+      |                        ^~~~~~~~
+/mnt/c/Users/User/Desktop/TESTpractic4/src/calc_after.cpp:65:24: note: '?' condition is false
+/mnt/c/Users/User/Desktop/TESTpractic4/src/calc_after.cpp:67:5: note: Taking false branch
+   67 |     if (mode == "array") { bad_array(); return 0; }
+      |     ^
+/mnt/c/Users/User/Desktop/TESTpractic4/src/calc_after.cpp:68:5: note: Taking true branch
+   68 |     if (mode == "leak")  { leak();      return 0; }
+      |     ^
+/mnt/c/Users/User/Desktop/TESTpractic4/src/calc_after.cpp:68:28: note: Calling 'leak'
+   68 |     if (mode == "leak")  { leak();      return 0; }
+      |                            ^~~~~~
+/mnt/c/Users/User/Desktop/TESTpractic4/src/calc_after.cpp:46:15: note: Memory is allocated
+   46 |     char* p = new char[10]; //2. утечка (нет delete[])
+      |               ^~~~~~~~~~~~
+/mnt/c/Users/User/Desktop/TESTpractic4/src/calc_after.cpp:47:1: note: Potential leak of memory pointed to by 'p'
+   47 | }
+      | ^
+/mnt/c/Users/User/Desktop/TESTpractic4/src/calc_after.cpp:50:9: warning: Although the value stored to 'a' is used in the enclosing expression, the value is never actually read from 'a' [clang-analyzer-deadcode.DeadStores]
+   50 |     if (a = b) return true; //3. присваивание в условии
+      |         ^   ~
+/mnt/c/Users/User/Desktop/TESTpractic4/src/calc_after.cpp:50:9: note: Although the value stored to 'a' is used in the enclosing expression, the value is never actually read from 'a'
+   50 |     if (a = b) return true; //3. присваивание в условии
+      |         ^   ~
+/mnt/c/Users/User/Desktop/TESTpractic4/src/calc_after.cpp:50:11: warning: an assignment within an 'if' condition is bug-prone [bugprone-assignment-in-if-condition]
+   50 |     if (a = b) return true; //3. присваивание в условии
+      |         ~~^~~
+/mnt/c/Users/User/Desktop/TESTpractic4/src/calc_after.cpp:50:11: note: if it should be an assignment, move it out of the 'if' condition
+/mnt/c/Users/User/Desktop/TESTpractic4/src/calc_after.cpp:50:11: note: if it is meant to be an equality check, change '=' to '=='
+/mnt/c/Users/User/Desktop/TESTpractic4/src/calc_after.cpp:50:11: warning: using the result of an assignment as a condition without parentheses [clang-diagnostic-parentheses]
+   50 |     if (a = b) return true; //3. присваивание в условии
+      |         ~~^~~
+/mnt/c/Users/User/Desktop/TESTpractic4/src/calc_after.cpp:50:11: note: place parentheses around the assignment to silence this warning
+   50 |     if (a = b) return true; //3. присваивание в условии
+      |           ^  
+      |         (    )
+/mnt/c/Users/User/Desktop/TESTpractic4/src/calc_after.cpp:50:11: note: use '==' to turn this assignment into an equality comparison
+   50 |     if (a = b) return true; //3. присваивание в условии
+      |           ^
+      |           ==
+Suppressed 13933 warnings (13933 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.

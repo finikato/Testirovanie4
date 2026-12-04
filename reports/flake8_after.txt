@@ -1,0 +1,10 @@
+log_parser_after.py:16:5: E722 do not use bare 'except'
+log_parser_after.py:43:5: F841 local variable 'unused' is assigned to but never used
+log_parser_after.py:65:1: E302 expected 2 blank lines, found 1
+log_parser_after.py:66:8: F841 local variable 'status' is assigned to but never used
+log_parser_after.py:70:1: E302 expected 2 blank lines, found 1
+log_parser_after.py:74:1: E302 expected 2 blank lines, found 1
+log_parser_after.py:78:1: E302 expected 2 blank lines, found 1
+log_parser_after.py:90:1: E302 expected 2 blank lines, found 1
+log_parser_after.py:97:1: E302 expected 2 blank lines, found 1
+log_parser_after.py:104:25: W292 no newline at end of file

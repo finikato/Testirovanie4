@@ -1,0 +1,26 @@
+************* Module log_parser_after
+log_parser_after.py:104:0: C0304: Final newline missing (missing-final-newline)
+log_parser_after.py:1:0: C0114: Missing module docstring (missing-module-docstring)
+log_parser_after.py:12:0: C0116: Missing function or method docstring (missing-function-docstring)
+log_parser_after.py:16:4: W0702: No exception type(s) specified (bare-except)
+log_parser_after.py:20:0: C0116: Missing function or method docstring (missing-function-docstring)
+log_parser_after.py:27:0: C0116: Missing function or method docstring (missing-function-docstring)
+log_parser_after.py:36:0: C0116: Missing function or method docstring (missing-function-docstring)
+log_parser_after.py:41:0: C0116: Missing function or method docstring (missing-function-docstring)
+log_parser_after.py:43:4: W0612: Unused variable 'unused' (unused-variable)
+log_parser_after.py:47:0: C0116: Missing function or method docstring (missing-function-docstring)
+log_parser_after.py:51:0: C0116: Missing function or method docstring (missing-function-docstring)
+log_parser_after.py:62:0: C0116: Missing function or method docstring (missing-function-docstring)
+log_parser_after.py:65:0: C0116: Missing function or method docstring (missing-function-docstring)
+log_parser_after.py:66:7: W0612: Unused variable 'status' (unused-variable)
+log_parser_after.py:70:0: C0116: Missing function or method docstring (missing-function-docstring)
+log_parser_after.py:74:0: C0116: Missing function or method docstring (missing-function-docstring)
+log_parser_after.py:75:8: W1514: Using open without explicitly specifying an encoding (unspecified-encoding)
+log_parser_after.py:75:8: R1732: Consider using 'with' for resource-allocating operations (consider-using-with)
+log_parser_after.py:78:0: C0116: Missing function or method docstring (missing-function-docstring)
+log_parser_after.py:92:4: W0601: Global variable '_cache' undefined at the module level (global-variable-undefined)
+log_parser_after.py:94:8: W0612: Unused variable 'i' (unused-variable)
+
+------------------------------------------------------------------
+Your code has been rated at 6.82/10 (previous run: 6.82/10, +0.00)
+

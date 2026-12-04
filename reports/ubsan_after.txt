@@ -1,0 +1,11 @@
+--- mode=array ---
+calc_after.cpp:42:12: runtime error: index 100 out of bounds for type 'int [10]'
+calc_after.cpp:42:14: runtime error: store to address 0x7ffcfa9f7250 with insufficient space for an object of type 'int'
+0x7ffcfa9f7250: note: pointer points here
+ 00 00 00 00  e8 72 9f fa fc 7f 00 00  00 f3 59 fa 16 f7 2b e7  c0 72 9f fa fc 7f 00 00  18 a7 a2 6a
+              ^ 
+--- mode=leak ---
+--- mode=null ---
+calc_after.cpp:56:8: runtime error: store to null pointer of type 'int'
+--- mode=div ---
+calc_after.cpp:61:15: runtime error: division by zero

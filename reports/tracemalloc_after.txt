@@ -1,0 +1,5 @@
+/mnt/c/Users/User/Desktop/TESTpractic4/src/log_parser_after.py:95: size=8251 KiB, count=1, average=8251 KiB
+<frozen importlib._bootstrap_external>:511: size=10.9 KiB, count=105, average=107 B
+/mnt/c/Users/User/Desktop/TESTpractic4/src/log_parser_after.py:70: size=936 B, count=2, average=468 B
+/usr/lib/python3.14/re/_parser.py:548: size=896 B, count=14, average=64 B
+/usr/lib/python3.14/re/_parser.py:704: size=880 B, count=13, average=68 B

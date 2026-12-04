@@ -1,0 +1,19 @@
+************* Module log_parser
+log_parser.py:1:0: C0114: Missing module docstring (missing-module-docstring)
+log_parser.py:12:0: C0116: Missing function or method docstring (missing-function-docstring)
+log_parser.py:12:13: W0621: Redefining name 'path' from outer scope (line 61) (redefined-outer-name)
+log_parser.py:16:4: W0702: No exception type(s) specified (bare-except)
+log_parser.py:20:0: C0116: Missing function or method docstring (missing-function-docstring)
+log_parser.py:27:0: C0116: Missing function or method docstring (missing-function-docstring)
+log_parser.py:36:0: C0116: Missing function or method docstring (missing-function-docstring)
+log_parser.py:41:0: C0116: Missing function or method docstring (missing-function-docstring)
+log_parser.py:43:4: W0612: Unused variable 'unused' (unused-variable)
+log_parser.py:47:0: C0116: Missing function or method docstring (missing-function-docstring)
+log_parser.py:51:0: C0116: Missing function or method docstring (missing-function-docstring)
+log_parser.py:51:11: W0621: Redefining name 'path' from outer scope (line 61) (redefined-outer-name)
+log_parser.py:61:11: W0123: Use of eval (eval-used)
+log_parser.py:2:0: W0611: Unused import os (unused-import)
+
+------------------------------------------------------------------
+Your code has been rated at 6.59/10 (previous run: 6.59/10, +0.00)
+
